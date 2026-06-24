@@ -1,6 +1,6 @@
 # mysql-cibernarium
 
-Ejercicios y consultas SQL del curso **"Gestiona bases de datos con MySQL"** impartido por [Gerald Kogler](https://geraldo.github.io) en el [Cibernarium de Barcelona](https://cibernarium.barcelonactiva.cat/).
+Ejercicios y consultas SQL del curso **"Gestiona bases de datos con MySQL"** impartido por [Gerald Kogler](https://github.com/geraldo) en el [Cibernarium de Barcelona](https://cibernarium.barcelonactiva.cat/).
 
 ---
 
