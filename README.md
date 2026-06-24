@@ -28,7 +28,7 @@ mysql-cibernarium/
 
 ## Temario
 
-### Día 1 — Fundamentos SQL
+### Día 1 - Fundamentos SQL
 Comandos: `SELECT`, `WHERE`, `ORDER BY`, `LIMIT`, `GROUP BY`, `HAVING`, funciones de agregación
 
 | # | Tema |
@@ -38,7 +38,7 @@ Comandos: `SELECT`, `WHERE`, `ORDER BY`, `LIMIT`, `GROUP BY`, `HAVING`, funcione
 | 3 | Consultas básicas: `SELECT`, `FROM`, `WHERE`, `ORDER BY`, `LIMIT` |
 | 4 | Agregación: `COUNT()`, `SUM()`, `AVG()`, `MIN()`, `MAX()`, `GROUP BY`, `HAVING` |
 
-### Día 2 — Manipulación de datos y relaciones
+### Día 2 - Manipulación de datos y relaciones
 Comandos: `INSERT`, `UPDATE`, `DELETE`, `ALTER TABLE`, funciones, vistas, `JOIN`, subqueries, `UNION`
 
 | # | Tema |
@@ -47,7 +47,7 @@ Comandos: `INSERT`, `UPDATE`, `DELETE`, `ALTER TABLE`, funciones, vistas, `JOIN`
 | 5 | Funciones de texto, número y fecha. Vistas con `CREATE VIEW` |
 | 6 | `UNION`, subqueries y tipos de `JOIN`: `INNER`, `LEFT`, `RIGHT`, `CROSS` |
 
-### Día 3 — Administración avanzada
+### Día 3 - Administración avanzada
 Comandos: triggers, eventos, mantenimiento, permisos, roles
 
 | # | Tema |
@@ -74,7 +74,7 @@ Comandos: triggers, eventos, mantenimiento, permisos, roles
 ## Orden de ejecución en MySQL
 
 ```
-FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → ORDER BY → LIMIT
+FROM -> JOIN -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY -> LIMIT
 ```
 
 | Cláusula | Cuándo actúa | Sobre qué |
@@ -87,14 +87,11 @@ FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → ORDER BY → LIMI
 ## Herramientas utilizadas
 
 - **MySQL / MariaDB** via XAMPP
-- **phpMyAdmin** — administración visual
-- **DBeaver** — cliente SQL multiplataforma
+- **phpMyAdmin** - administración visual
+- **DBeaver** - cliente SQL multiplataforma
 
 ---
 
 ## Autora
-
-**Lourdes** — Técnica de Laboratorio Clínico en transición hacia Health Data Science.
-Máster en Behavioural Data Science (IL3-UB) · Microcredencial en IA & Big Data en Salud (UAB).
 
 [![GitHub](https://img.shields.io/badge/GitHub-Minikira85-181717?logo=github)](https://github.com/Minikira85)
